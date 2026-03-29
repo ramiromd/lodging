@@ -40,4 +40,4 @@ Usar cuando el usuario pide: "hoteles a X km de [lugar]", "hospedajes cerca de [
   - El valor del campo `formatted_address`, provisto en la respuesta de la consulta GET.
   - El valor del campo `place_id`, provisto en la respuesta de la consulta GET.
   - Los valores de la latitud `geometry.location.lat` y longitud `geometry.location.lng`
-- Recordar los valores de latitud `geometry.location.lat` y longitud ``geometry.location.lng` para el siguiente paso.
+- Recordar los valores de latitud `geometry.location.lat` y longitud `geometry.location.lng` para el siguiente paso.
